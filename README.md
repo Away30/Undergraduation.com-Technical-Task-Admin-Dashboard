@@ -6,7 +6,7 @@ A comprehensive internal CRM dashboard for managing university admissions and st
 **Leqi Chen**
 *Built for Undergraduation.com Technical Task*
 
-##Quick Start
+## Quick Start
 
 **One-Command Setup:**
 ```bash
