@@ -262,3 +262,4 @@ JWT_SECRET=university-crm-dev-secret-key-${Date.now()}`;
 
 // 运行主函数
 main();
+
