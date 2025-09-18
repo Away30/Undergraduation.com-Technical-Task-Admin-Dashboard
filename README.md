@@ -6,29 +6,46 @@ A comprehensive internal CRM dashboard for managing university admissions and st
 **Leqi Chen**
 *Built for Undergraduation.com Technical Task*
 
-##Quick Start
+## Quick Start
 
-**One-Command Setup:**
+### 1. Install Dependencies
+
 ```bash
-./start.sh
+# Install frontend dependencies
+npm install
+
+# Install backend dependencies
+cd backend
+npm install
 ```
 
-This will automatically:
-- Install all dependencies
-- Start both frontend and backend servers
-- Seed the database with demo data
-- Open the application in your browser
+### 2. Start Development Servers
 
-**Alternative Start Methods:**
+**Terminal 1 - Backend:**
 ```bash
-# Node.js version (cross-platform)
-node start.js
-
-# Windows
-start.bat
+cd backend
+npm run dev
 ```
 
-For detailed setup instructions, see [START_GUIDE.md](./START_GUIDE.md)
+**Terminal 2 - Frontend:**
+```bash
+npm run dev
+```
+
+### 3. Seed Demo Data
+
+Once both servers are running, seed the database with mock data:
+
+```bash
+curl -X POST http://localhost:3001/api/seed/full \
+  -H "Content-Type: application/json" \
+  -d '{"studentCount": 50}'
+```
+
+### 4. Access the Application
+
+- **Frontend**: http://localhost:3000
+- **Backend API**: http://localhost:3001
 
 
 ## Features
