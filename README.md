@@ -3,7 +3,7 @@
 A comprehensive internal CRM dashboard for managing university admissions and student interactions. Built for undergraduation.com to help track student engagement, application progress, and communication history.
 
 ## 👨‍💻 Author
-**Away** - Full Stack Developer  
+**Leqi Chen** - Full Stack Developer  
 *Built for Undergraduation.com Technical Task*
 
 ## 🚀 Quick Start
