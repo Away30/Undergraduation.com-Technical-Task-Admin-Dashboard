@@ -2,6 +2,8 @@
 
 本项目提供了多种一键启动脚本，让您能够快速启动整个University CRM系统。
 
+**作者**: Leqi Chen - Full Stack Developer
+
 ## 📋 可用的启动脚本
 
 ### 1. Shell脚本 (推荐 - macOS/Linux)
